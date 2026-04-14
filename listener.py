@@ -64,7 +64,7 @@ def scan_blocks(chain, start_block, end_block, contract_address, eventfile='depo
                 'token': evt.args['token'],
                 'recipient': evt.args['recipient'],
                 'amount': evt.args['amount'],
-                'transactionHash': '0x' + evt.transactionHash.hex(),
+                'transactionHash': evt.transactionHash.hex(),
                 'address': evt.address,
                 'date': datetime.now().strftime('%d/%m/%Y %H:%M:%S'),
             })
